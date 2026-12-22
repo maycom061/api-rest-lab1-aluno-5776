@@ -7,4 +7,4 @@ def test_health_endpoint():
     assert resp.status_code == 200
     dados = resp.get_json()
     assert dados["status"] == "ok"
-    assert dados["aluno_id"] == "aluno-0000"
+    assert dados["aluno_id"] == "aluno-5776"
